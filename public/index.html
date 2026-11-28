@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sattorov Jo'rabek</title>
+
+  <!-- 1. SEO: Qidiruv tizimlariga asosiy manzil yangi domen ekanligini ko'rsatadi -->
+  <link rel="canonical" href="https://sjorabek42.vercel.app/" id="canonical-link" />
+
+  <!-- 2. SEO: Eski sahifani qidiruv natijalarida takroran indekslamaslik uchun -->
+  <meta name="robots" content="noindex, follow" />
+
+  <!-- 3. Zaxira yo'naltirish: JavaScript o'chirilgan brauzerlar va botlar uchun (0 soniya) -->
+  <meta http-equiv="refresh" content="0; url=https://sjorabek42.vercel.app/" id="meta-refresh" />
+
+  <!-- 4. Asosiy tezkor yo'naltirish: Ichki sahifa manzili va parametrlarni saqlab o'tkazadi -->
+  <script>
+    (function () {
+      var newDomain = "https://sjorabek42.vercel.app";
+      var currentPath = window.location.pathname || "/";
+      var currentSearch = window.location.search || "";
+      var currentHash = window.location.hash || "";
+      var targetUrl = newDomain + currentPath + currentSearch + currentHash;
+
+      // Canonical va Meta teglarni joriy ichki sahifaga moslab yangilash
+      var canonicalTag = document.getElementById("canonical-link");
+      if (canonicalTag) canonicalTag.setAttribute("href", targetUrl);
+
+      var refreshTag = document.getElementById("meta-refresh");
+      if (refreshTag) refreshTag.setAttribute("content", "0; url=" + targetUrl);
+
+      // Tarixga (History) eski sahifani yozmasdan darhol almashtirish
+      window.location.replace(targetUrl);
+    })();
+  </script>
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f9fafb;
+      color: #111827;
+      text-align: center;
+      padding: 20px;
+    }
+    .box {
+      max-width: 420px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Sayt yangi manzilga ko'chdi</h2>
+    <p>Siz avtomatik ravishda yangi sahifaga yo'naltirilmoqdasiz. Agar o'tish amalga oshmasa, quyidagi havolaga bosing:</p>
+    <p><a href="https://sjorabek42.vercel.app/" id="fallback-link">Sattorov Jo'rabek Saytiga o'tish →</a></p>
+  </div>
+
+  <script>
+    // Zaxira havolani ham aniq ichki sahifaga moslab qo'yish
+    var fallback = document.getElementById("fallback-link");
+    if (fallback) {
+      fallback.href = "https://sjorabek42.vercel.app" + window.location.pathname + window.location.search + window.location.hash;
+    }
+  </script>
+</body>
+</html>
