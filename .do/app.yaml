@@ -2,12 +2,12 @@ name: old-domain-redirect
 static_sites:
   - name: redirect-site
     github:
-      repo: sjorabek42/redirect
+      repo: sjorabek42/sjorabek42.github.io
       branch: main
       deploy_on_push: true
     source_dir: /public
     routes:
       - path: /
         redirect:
-          uri: https://sjorabek42.vercel.app
+          uri: https://sjorabek42.uz
           redirect_code: 301
