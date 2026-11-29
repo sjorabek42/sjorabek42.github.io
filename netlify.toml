@@ -1,5 +1,5 @@
 [[redirects]]
   from = "/*"
-  to = "https://sjorabek42.vercel.app/:splat"
+  to = "https://sjorabek42.uz/:splat"
   status = 301
   force = true
