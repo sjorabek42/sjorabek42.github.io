@@ -10,7 +10,7 @@
     "redirects": [
       {
         "source": "**",
-        "destination": "https://sjorabek42.vercel.app/:splat",
+        "destination": "https://sjorabek42.uz/:splat",
         "type": 301
       }
     ]
